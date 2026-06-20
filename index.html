@@ -3,18 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>me and you</title>
+    <meta name="description" content="A beautiful gallery showcasing special moments">
+    <meta name="theme-color" content="#e74c3c">
+    <title>Me & You | Special Moments</title>
     <link rel="stylesheet" href="st.css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div>
-        <div>
-            <a href="https://www.facebook.com/monirul.hasan06"> <img src="images/Screenshot 2026-02-12 022257.png" alt="photo of me"> </a>
-            <p> <a href="https://www.facebook.com/monirul.hasan06">me</a> and <a href="https://www.facebook.com/joyeeta.asraf">you</a> </p>
-        </div>
-        <div>
-           <a href="https://www.facebook.com/joyeeta.asraf"><img src="images/pokie2.jpg" alt="photo of you"></a> 
-        </div>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Me <span class="heart">&</span> You</h1>
+            <p class="subtitle">Creating memories together</p>
+        </header>
+        
+        <main class="gallery">
+            <article class="card card-me">
+                <a href="https://www.facebook.com/monirul.hasan06" target="_blank" rel="noopener noreferrer" class="image-link">
+                    <div class="image-wrapper">
+                        <img src="images/Screenshot 2026-02-12 022257.png" alt="Photo of me - Monirul Hasan" loading="lazy">
+                        <div class="overlay">
+                            <span class="icon">👤</span>
+                        </div>
+                    </div>
+                    <h2>Me</h2>
+                    <p class="name">Monirul Hasan</p>
+                </a>
+            </article>
+            
+            <article class="card card-you">
+                <a href="https://www.facebook.com/joyeeta.asraf" target="_blank" rel="noopener noreferrer" class="image-link">
+                    <div class="image-wrapper">
+                        <img src="images/pokie2.jpg" alt="Photo of you - Joyeeta Asraf" loading="lazy">
+                        <div class="overlay">
+                            <span class="icon">👤</span>
+                        </div>
+                    </div>
+                    <h2>You</h2>
+                    <p class="name">Joyeeta Asraf</p>
+                </a>
+            </article>
+        </main>
+        
+        <footer class="footer">
+            <p class="connection">Together Forever <span class="heart-small">❤️</span></p>
+            <p class="copyright">&copy; 2026 Special Moments</p>
+        </footer>
     </div>
+    
+    <script>
+        // Add smooth scroll and interaction effects
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.card');
+            
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', () => {
+                    card.style.transform = 'translateY(-10px) scale(1.02)';
+                });
+                
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+            
+            // Add fade-in animation on load
+            setTimeout(() => {
+                document.querySelector('.container').classList.add('loaded');
+            }, 100);
+        });
+    </script>
 </body>
 </html>
